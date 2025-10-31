@@ -1,0 +1,32 @@
+# Sensitive files
+.env
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# API keys and secrets
+config/secrets.json
+token.txt
+
+# Virtual environments
+.venv/
+env/
+
+# IDE files
+.vscode/settings.json  # If contains secrets
+*.swp
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# OS files
+Thumbs.db
+Desktop.ini
